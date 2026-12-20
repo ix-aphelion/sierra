@@ -1,0 +1,2334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>sierra</title>
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f3f1ea;
+  --card:#fbfaf5;
+  --chip:#e7eddb;
+  --glass:#e2e9e6;
+  --ink:#2f4a2a;
+  --mute:#5b6855;
+  --on:#3f6b35;
+  --onInk:#fbfaf5;
+  --line:#e1ddd0;
+  --stage-bg:#fbfaf5;
+  --stage-title:#2f4a2a;
+  --stage-mute:#5b6855;
+  --stage-play:#3f6b35;
+}
+:root,:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:16px/1.55 "Zen Kaku Gothic New",system-ui,sans-serif;
+  overflow-x:clip;
+  padding-bottom:44px;
+}
+h1,h2,h3{font-family:"Zen Maru Gothic",system-ui,sans-serif;line-height:1.05;margin:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--on);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Main rounded stage card (terra garden container grammar) */
+.stage{
+  position:relative;
+  margin-top:20px;
+  border-radius:28px;
+  overflow:hidden;
+  background:var(--stage-bg);
+  border:0;
+  min-height:clamp(420px,64vh,640px);
+  display:flex;
+  flex-direction:column;
+  user-select:none;
+  -webkit-user-select:none;
+  transition:background .22s ease;
+}
+
+.stage::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:.035;
+  background-image:radial-gradient(currentColor .65px,transparent .65px);
+  background-size:7px 7px;
+  color:var(--stage-title);
+}
+
+.sheetScroll{
+  position:relative;
+  z-index:1;
+  flex:1 1 auto;
+  overflow-y:auto;
+  max-height:72vh;
+  padding:28px 56px 76px;
+}
+
+.sheetTop{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:14px;
+  padding-right:52px;
+}
+
+.sheetTitle{
+  font:700 clamp(20px,2.4vw,26px)/1.15 "Zen Maru Gothic",system-ui,sans-serif;
+  color:var(--stage-title);
+  background:transparent;
+  border:0;
+  border-bottom:1.5px solid transparent;
+  padding:2px 0;
+  width:min(420px,100%);
+  outline:none;
+  transition:border-color .15s ease,color .2s ease;
+}
+.sheetTitle:hover,.sheetTitle:focus{border-bottom-color:rgba(128,128,128,.35)}
+
+.sheetCatalog{
+  font-size:13px;
+  color:var(--stage-mute);
+  white-space:nowrap;
+}
+
+.stavesWrap{
+  position:relative;
+  width:100%;
+}
+
+.staves{
+  display:flex;
+  flex-direction:column;
+  gap:0;
+}
+
+.staff-row{
+  position:relative;
+  width:100%;
+}
+
+.staff-svg{
+  display:block;
+  width:100%;
+  height:auto;
+  overflow:visible;
+  cursor:crosshair;
+}
+
+/* Freehand graphite sketch layer spanning all staves */
+.sketch-layer{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  overflow:visible;
+  pointer-events:none;
+  z-index:2;
+}
+.stage.pencil-mode .sketch-layer{
+  pointer-events:auto;
+  cursor:crosshair;
+}
+.stage.eraser-mode .sketch-layer{
+  pointer-events:auto;
+  cursor:none;
+}
+.stage.pencil-mode .staff-svg,
+.stage.eraser-mode .staff-svg{
+  pointer-events:none;
+}
+.sketch-stroke{
+  cursor:pointer;
+}
+.stage.pencil-mode .sketch-stroke:hover{
+  opacity:.55;
+}
+.stage.eraser-mode .sketch-stroke{
+  cursor:none;
+}
+.eraser-ring{
+  position:fixed;
+  top:0;
+  left:0;
+  border-radius:50%;
+  border:1.5px solid var(--stage-title);
+  background:rgba(128,140,128,.12);
+  pointer-events:none;
+  transform:translate(-50%,-50%);
+  z-index:30;
+  display:none;
+}
+.eraser-ring.active{
+  border-color:var(--stage-play);
+  background:rgba(63,107,53,.16);
+}
+
+.staff-remove{
+  position:absolute;
+  top:46%;
+  right:-36px;
+  transform:translateY(-50%);
+  width:28px;
+  height:28px;
+  border-radius:50%;
+  border:0;
+  background:var(--glass);
+  color:var(--ink);
+  font-size:15px;
+  line-height:1;
+  display:grid;
+  place-items:center;
+  opacity:0;
+  z-index:3;
+  transition:opacity .15s ease,background .15s ease;
+}
+.staff-row:hover .staff-remove{opacity:1}
+.staff-remove:hover{background:#d5dfdb}
+
+.addStaffRow{
+  margin-top:14px;
+  display:flex;
+  justify-content:center;
+}
+
+.addStaffPill{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  min-height:40px;
+  padding:0 18px;
+  border-radius:99px;
+  border:1.5px dashed rgba(128,136,128,.38);
+  background:transparent;
+  color:var(--stage-mute);
+  font-size:14px;
+  font-weight:500;
+  transition:border-color .15s ease,color .15s ease,background .15s ease;
+}
+.addStaffPill:hover{
+  border-color:var(--stage-play);
+  color:var(--stage-title);
+  background:rgba(128,148,128,.1);
+}
+
+/* Interactive SVG elements */
+.clef-group{cursor:pointer}
+.clef-group:hover path,.clef-group:hover circle{stroke:var(--stage-play)}
+.note-group{cursor:grab}
+.note-group.dragging{cursor:grabbing}
+.note-group:hover .note-ink{stroke:var(--stage-play)}
+.note-group:hover .note-fill{fill:var(--stage-play)}
+.note-group.active-play .note-ink{stroke:var(--stage-play)!important}
+.note-group.active-play .note-fill{fill:var(--stage-play)!important}
+.slur-group{cursor:pointer}
+.slur-group:hover .slur-path{stroke:var(--stage-play);stroke-width:1.8}
+.dynamic-group{cursor:pointer}
+.dynamic-group:hover text{fill:var(--stage-play)}
+
+/* Floating pills & menu inside stage (exact terra styling) */
+.toast[hidden]{display:none}
+.toast{
+  position:absolute;
+  left:16px;
+  top:16px;
+  z-index:4;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  max-width:calc(100% - 96px);
+  font-size:13px;
+  line-height:1.35;
+  padding:8px 16px;
+  border-radius:18px;
+  background:rgba(223,230,234,.92);
+  color:#2f3b33;
+  pointer-events:none;
+  animation:fade .18s ease-out;
+}
+.toast .dotMark{
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:var(--on);
+  flex:none;
+}
+
+.stat{
+  position:absolute;
+  left:16px;
+  bottom:16px;
+  z-index:3;
+  max-width:calc(100% - 32px);
+  margin:0;
+  padding:8px 16px;
+  border-radius:99px;
+  background:rgba(223,230,234,.88);
+  font-size:13px;
+  color:#2f3b33;
+  pointer-events:none;
+}
+
+.menuBtn{
+  position:absolute;
+  top:12px;
+  right:12px;
+  z-index:5;
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  border:0;
+  padding:0;
+  display:grid;
+  place-items:center;
+  background:rgba(223,230,234,.92);
+  color:#2f3b33;
+}
+.menuBtn:hover{background:#d5dfdb}
+.menuBtn[aria-expanded=true]{background:var(--card);box-shadow:0 0 0 2px var(--on)}
+
+.dd{
+  position:absolute;
+  top:70px;
+  right:12px;
+  z-index:6;
+  width:min(240px,calc(100% - 24px));
+  padding:8px;
+  border-radius:24px;
+  background:var(--card);
+  border:1px solid #ebe7db;
+  box-shadow:0 14px 34px rgba(47,74,42,.13),0 2px 6px rgba(47,74,42,.06);
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  transform-origin:top right;
+  animation:ddIn .16s ease-out;
+}
+.dd[hidden]{display:none}
+@keyframes ddIn{from{opacity:0;transform:translateY(-6px) scale(.97)}}
+@keyframes fade{from{opacity:0}}
+
+.mi{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  width:100%;
+  min-height:50px;
+  padding:0 16px;
+  border:0;
+  border-radius:16px;
+  background:transparent;
+  color:var(--ink);
+  font:500 16px "Zen Kaku Gothic New",sans-serif;
+  text-align:left;
+}
+.mi svg{flex:none;color:#3f4f3a}
+.mi:hover,.mi:focus-visible{background:#efede5;outline:none}
+
+.ov{
+  position:absolute;
+  inset:0;
+  z-index:4;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(4px);
+  overflow:auto;
+  color:var(--ink);
+  animation:fade .18s ease-out;
+  cursor:default;
+}
+.ov[hidden]{display:none}
+
+.panel{max-width:980px;margin:0 auto;padding:72px 24px 32px}
+.panel[hidden]{display:none}
+.back{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  min-height:44px;
+  padding:0 16px 0 12px;
+  margin-bottom:14px;
+  border-radius:99px;
+  border:0;
+  background:rgba(223,230,234,.95);
+  color:#2f3b33;
+  font-size:14px;
+  font-weight:500;
+}
+.back:hover{background:#d5dfdb}
+.panel h2{font-size:clamp(28px,4vw,36px);font-weight:700;margin-bottom:18px;color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.cards div{background:var(--card);border:1px solid #e4e0d3;border-radius:20px;padding:16px 18px}
+.cards h3{font-size:19px;font-weight:500;margin-bottom:6px;color:var(--ink)}
+.cards p,.about p{margin:0;font-size:15px;color:#4a5644}
+
+.about{
+  background:var(--card);
+  border:1px solid #e4e0d3;
+  border-radius:22px;
+  padding:24px;
+  max-width:560px;
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+.about .hi{font-size:18px;line-height:1.5;color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  min-height:44px;
+  padding:0 18px 0 14px;
+  border-radius:99px;
+  background:var(--chip);
+  color:var(--ink);
+  font:500 14px "Zen Kaku Gothic New",sans-serif;
+  text-decoration:none;
+}
+.links a:hover{background:var(--on);color:var(--onInk)}
+
+/* Modular control boxes below stage (exact terra ctrl/box/chip system) */
+.ctrl{display:flex;flex-wrap:wrap;gap:12px;padding-top:14px}
+.box{flex:1 1 auto;background:var(--card);border:0;border-radius:22px;padding:12px 14px 14px}
+.box h3{margin:0 0 9px 4px;font-size:14px;font-weight:500;color:var(--mute);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.box h3 .sub{font-size:12.5px;color:var(--ink);font-family:"Zen Kaku Gothic New",system-ui,sans-serif;font-weight:500}
+.grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  min-height:44px;
+  padding:0 16px;
+  border-radius:99px;
+  border:0;
+  background:var(--glass);
+  color:var(--ink);
+  font-size:14px;
+  font-weight:500;
+  transition:filter .12s ease,background .15s ease,color .15s ease;
+}
+.chip.sage{background:var(--chip)}
+.chip:hover{filter:brightness(.96)}
+.chip[aria-pressed=true]{background:var(--on);color:var(--onInk)}
+.chip.ok{background:var(--on);color:var(--onInk)}
+.dot{width:14px;height:14px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.16)}
+.pen-colors{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  min-height:44px;
+  padding:0 12px;
+  border-radius:99px;
+  background:var(--glass);
+  animation:fade .15s ease-out;
+}
+.pen-colors[hidden]{display:none}
+.swatch{
+  width:22px;
+  height:22px;
+  border-radius:50%;
+  border:0;
+  padding:0;
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);
+  transition:transform .12s ease,box-shadow .12s ease;
+}
+.swatch:hover{transform:scale(1.1)}
+.swatch[aria-pressed=true]{
+  box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--on);
+}
+
+/* Range slider styled to fit terra's soft pill aesthetic */
+.sliderWrap{
+  display:flex;
+  align-items:center;
+  min-height:44px;
+  padding:0 14px;
+  border-radius:99px;
+  background:var(--glass);
+  min-width:190px;
+  flex:1 1 190px;
+}
+.sliderWrap input[type=range]{
+  width:100%;
+  accent-color:var(--on);
+  cursor:pointer;
+}
+
+.note{font-size:13px;color:var(--mute);margin:0 auto;padding-top:12px}
+.keys{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:10px;font-size:13px;color:var(--mute)}
+.keys b{font-weight:500;color:var(--ink)}
+.keys span{display:flex;align-items:center;gap:6px;white-space:nowrap}
+kbd{font:500 12px "Zen Kaku Gothic New",sans-serif;border-radius:6px;padding:1px 7px;background:var(--glass);color:#2f3b33}
+
+@media (max-width:720px){
+  .sheetScroll{padding:22px 20px 72px}
+  .staff-remove{right:-4px;top:12px;transform:none;opacity:.7}
+  .sheetTop{flex-direction:column;gap:2px}
+}
+</style>
+</head>
+<body>
+<h1 class="sr">sierra</h1>
+
+<section class="wrap">
+  <div class="stage" id="stage">
+    <div class="toast" id="toast" role="status" hidden></div>
+
+    <div class="sheetScroll" id="sheetScroll">
+      <div class="sheetTop">
+        <input class="sheetTitle" id="sheetTitle" value="Untitled Sketch No. 1" aria-label="Sheet title" />
+        <span class="sheetCatalog">No. 1 — Manuscript</span>
+      </div>
+      <div class="stavesWrap" id="stavesWrap">
+        <div class="staves" id="staves"></div>
+        <svg class="sketch-layer" id="sketchSvg" preserveAspectRatio="none"></svg>
+      </div>
+      <div class="addStaffRow">
+        <button class="addStaffPill" id="addStaffInline">+ Add another staff</button>
+      </div>
+    </div>
+
+    <p class="stat" id="stat" aria-live="polite">0 notes · 1 staff</p>
+
+    <button class="menuBtn" id="menuBtn" aria-expanded="false" aria-controls="menuList" aria-haspopup="menu" aria-label="Open menu">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+        <path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <div class="dd" id="menuList" role="menu" aria-label="Menu" hidden>
+      <button class="mi" role="menuitem" data-panel="info">
+        <svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="10" cy="10" r="7.5"/><path d="M10 9v4.6M10 6.4v.1"/>
+        </svg>
+        Info
+      </button>
+      <button class="mi" role="menuitem" data-panel="about">
+        <svg width="22" height="22" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <circle cx="10" cy="6.6" r="3.1"/><path d="M4 16.6c.8-3 3.2-4.6 6-4.6s5.2 1.6 6 4.6"/>
+        </svg>
+        About the dev
+      </button>
+    </div>
+
+    <div class="ov" id="ov" hidden>
+      <section class="panel" id="p-info" hidden aria-label="Info">
+        <button class="back">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Back
+        </button>
+        <h2>Info</h2>
+        <div class="cards">
+          <div><h3>Place, stack &amp; reroll</h3><p>Click any staff line to drop a random note. Click directly above or below an existing note to stack a chord onto the same stem. Click an existing note to reroll its type.</p></div>
+          <div><h3>Drag &amp; scroll</h3><p>Drag notes horizontally to adjust timing or vertically to repitch. Scroll your mouse wheel over a note to nudge its pitch up or down by one step.</p></div>
+          <div><h3>Freehand pencil layer</h3><p>Switch Mode to Pencil (or press D) to sketch strokes directly over the music staves in default ink, red, blue, or yellow. Switch to Eraser (E) to scrub away strokes with the circle cursor.</p></div>
+          <div><h3>Sketchiness slider</h3><p>Slide from Crisp engraved notation to Hand-drawn pencil all the way to Wild graphic score—stretching stems and adding expressive graphite hairlines.</p></div>
+          <div><h3>Slurs, dynamics &amp; clefs</h3><p>Hold Shift and drag to draw curved slurs. Click below a staff to stamp dynamics (pp, mf, rit.). Click the clef on the left to toggle Treble and Bass.</p></div>
+          <div><h3>Themes &amp; SVG export</h3><p>Switch between Cream, Sepia, Sage, and Blueprint stationery editions. Copy SVG puts your entire sheet—including pencil sketches—onto your clipboard as editable vectors.</p></div>
+        </div>
+      </section>
+
+      <section class="panel" id="p-about" hidden aria-label="About the dev">
+        <button class="back">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Back
+        </button>
+        <h2>About the dev</h2>
+        <div class="about">
+          <p class="hi">Hi, I'm Kaka Inochi, a visual designer. This is my side project, made just for fun.</p>
+          <div class="links">
+            <a href="https://www.instagram.com/aphel1on._/" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="3" width="14" height="14" rx="4.2"/><circle cx="10" cy="10" r="3.2"/><circle cx="14.2" cy="5.8" r=".6" fill="currentColor" stroke="none"/>
+              </svg>
+              Instagram
+            </a>
+            <a href="https://kaka-inochi-portfolio.framer.website/" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="14" height="11" rx="2.5"/><path d="M7.5 5V4a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1"/>
+              </svg>
+              Portfolio
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
+
+<section class="wrap ctrl" id="bar">
+  <div class="box">
+    <h3>Mode</h3>
+    <div class="grp" role="group" aria-label="Tool mode">
+      <button class="chip" data-mode="notes" aria-pressed="true">Notes</button>
+      <button class="chip" data-mode="pencil" aria-pressed="false">Pencil</button>
+      <div class="pen-colors" id="penColors" role="group" aria-label="Pencil color" hidden>
+        <button class="swatch" data-pen-color="default" id="defaultPenSwatch" aria-pressed="true" title="Default ink" aria-label="Default ink"></button>
+        <button class="swatch" data-pen-color="#EF0808" aria-pressed="false" style="background:#EF0808" title="Red" aria-label="Red"></button>
+        <button class="swatch" data-pen-color="#0000FF" aria-pressed="false" style="background:#0000FF" title="Blue" aria-label="Blue"></button>
+        <button class="swatch" data-pen-color="#FECF00" aria-pressed="false" style="background:#FECF00" title="Yellow" aria-label="Yellow"></button>
+      </div>
+      <button class="chip" data-mode="eraser" aria-pressed="false">Eraser</button>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3>Sheet</h3>
+    <div class="grp" role="group" aria-label="Sheet actions">
+      <button class="chip sage" id="addStaffBtn">+ Add staff</button>
+      <button class="chip sage" id="scatterBtn">Randomize</button>
+      <button class="chip" id="clearBtn">Clear</button>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3><span>Sketchiness</span><span class="sub" id="sketchLabel">Hand-drawn</span></h3>
+    <div class="grp">
+      <div class="sliderWrap">
+        <input id="sketchSlider" type="range" min="0" max="100" value="25" aria-label="Sketchiness" />
+      </div>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3>Paper</h3>
+    <div class="grp" role="group" aria-label="Paper themes">
+      <button class="chip" data-theme-id="white" aria-pressed="false"><span class="dot" style="background:#ffffff"></span>White</button>
+      <button class="chip" data-theme-id="cream" aria-pressed="true"><span class="dot" style="background:#f5f1e4"></span>Cream</button>
+      <button class="chip" data-theme-id="sepia" aria-pressed="false"><span class="dot" style="background:#e7d4b3"></span>Sepia</button>
+      <button class="chip" data-theme-id="sage" aria-pressed="false"><span class="dot" style="background:#cfe0c9"></span>Sage</button>
+      <button class="chip" data-theme-id="blueprint" aria-pressed="false"><span class="dot" style="background:#214a7d"></span>Blueprint</button>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3>Playback</h3>
+    <div class="grp" role="group" aria-label="Playback">
+      <button class="chip" id="playBtn" aria-pressed="false">Play</button>
+      <button class="chip" id="soundToggle" aria-pressed="true">Sound</button>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3>Default clef</h3>
+    <div class="grp" role="group" aria-label="Default clef">
+      <button class="chip" data-clef="treble" aria-pressed="true">Treble</button>
+      <button class="chip" data-clef="bass" aria-pressed="false">Bass</button>
+    </div>
+  </div>
+
+  <div class="box">
+    <h3>Export</h3>
+    <div class="grp" role="group" aria-label="Export">
+      <button class="chip" id="copySvgBtn">Copy SVG</button>
+      <button class="chip" id="downloadSvgBtn">Save SVG</button>
+      <button class="chip" id="exportPngBtn">Save PNG</button>
+    </div>
+  </div>
+</section>
+
+<p class="wrap note">Click a staff to place a note, click above/below a note to stack a chord, or switch to Pencil to sketch freely over the score. Saved automatically in this browser.</p>
+
+<div class="wrap keys" aria-label="Shortcuts">
+  <b>Controls</b>
+  <span><kbd>Click</kbd>Add / stack / reroll</span>
+  <span><kbd>Drag</kbd>Move &amp; repitch</span>
+  <span><kbd>Scroll</kbd>Nudge pitch</span>
+  <span><kbd>Shift</kbd>+<kbd>Drag</kbd>Draw slur</span>
+  <span><kbd>D</kbd>Pencil</span>
+  <span><kbd>E</kbd>Eraser</span>
+  <span><kbd>Space</kbd>Play</span>
+  <span><kbd>A</kbd>Add staff</span>
+  <span><kbd>R</kbd>Randomize</span>
+  <span><kbd>Esc</kbd>Close menu</span>
+</div>
+
+<div class="eraser-ring" id="eraserRing" aria-hidden="true"></div>
+
+<script>
+const SVG_NS = "http://www.w3.org/2000/svg";
+const STORAGE_KEY = "nota-music-sheet-v2";
+
+// Staff geometry in SVG viewBox coordinates
+const VIEW_W = 820;
+const VIEW_H = 136;
+const LINE_GAP = 10.5;
+const HALF_STEP = LINE_GAP / 2;
+const TOP_LINE_Y = 40;
+const BOTTOM_LINE_Y = TOP_LINE_Y + LINE_GAP * 4;
+const DYNAMICS_ZONE_Y = BOTTOM_LINE_Y + 18;
+const STAFF_LEFT = 12;
+const STAFF_RIGHT = 808;
+const NOTE_MIN_X = 68;
+const NOTE_MAX_X = 792;
+
+const THEMES = {
+  white: {
+    name: "White",
+    paper: "#ffffff",
+    ink: "#2b2c2a",
+    clef: "#373936",
+    title: "#1f241e",
+    mute: "#666b64",
+    staffLine: "#c8c8c5",
+    barEdge: "#a6a6a2",
+    barMid: "#dcdcd8",
+    ledger: "#9c9c98",
+    slur: "#474a45",
+    dynamic: "#454843",
+    playHi: "#3f6b35",
+    ghostFill: "rgba(63,107,53,0.18)",
+    ghostStroke: "rgba(63,107,53,0.55)"
+  },
+  cream: {
+    name: "Cream",
+    paper: "#fbfaf5",
+    ink: "#3e4139",
+    clef: "#4a5244",
+    title: "#2f4a2a",
+    mute: "#5b6855",
+    staffLine: "#c0bbb0",
+    barEdge: "#a39f94",
+    barMid: "#d4d0c5",
+    ledger: "#989488",
+    slur: "#585d51",
+    dynamic: "#53584b",
+    playHi: "#3f6b35",
+    ghostFill: "rgba(63,107,53,0.2)",
+    ghostStroke: "rgba(63,107,53,0.55)"
+  },
+  sepia: {
+    name: "Sepia",
+    paper: "#f5ecda",
+    ink: "#4a3826",
+    clef: "#59432d",
+    title: "#3d2c1c",
+    mute: "#7d6852",
+    staffLine: "#c8b598",
+    barEdge: "#a99272",
+    barMid: "#d6c5ab",
+    ledger: "#9c8566",
+    slur: "#66503a",
+    dynamic: "#634c36",
+    playHi: "#9e472a",
+    ghostFill: "rgba(158,71,42,0.18)",
+    ghostStroke: "rgba(158,71,42,0.55)"
+  },
+  sage: {
+    name: "Sage",
+    paper: "#eef3ea",
+    ink: "#2a4227",
+    clef: "#355331",
+    title: "#233b20",
+    mute: "#587054",
+    staffLine: "#b0c3ab",
+    barEdge: "#8da787",
+    barMid: "#c5d5c0",
+    ledger: "#7c9677",
+    slur: "#3e5e3a",
+    dynamic: "#3a5636",
+    playHi: "#c8553d",
+    ghostFill: "rgba(200,85,61,0.18)",
+    ghostStroke: "rgba(200,85,61,0.55)"
+  },
+  blueprint: {
+    name: "Blueprint",
+    paper: "#183457",
+    ink: "#e8f1fb",
+    clef: "#dceafc",
+    title: "#f2f7ff",
+    mute: "#9ab7d9",
+    staffLine: "#476e9c",
+    barEdge: "#6891c2",
+    barMid: "#365a85",
+    ledger: "#7ba2d1",
+    slur: "#c4dbf5",
+    dynamic: "#d6e6fa",
+    playHi: "#ffd27d",
+    ghostFill: "rgba(255,210,125,0.22)",
+    ghostStroke: "rgba(255,210,125,0.68)"
+  }
+};
+
+const TREBLE_STEP_TO_FREQ = {
+  "-2": 880.00, "-1": 783.99, "0": 698.46, "1": 659.25, "2": 587.33,
+  "3": 523.25, "4": 493.88, "5": 440.00, "6": 392.00, "7": 349.23,
+  "8": 329.63, "9": 293.66, "10": 261.63
+};
+
+const BASS_STEP_TO_FREQ = {
+  "-2": 261.63, "-1": 246.94, "0": 220.00, "1": 196.00, "2": 174.61,
+  "3": 164.81, "4": 146.83, "5": 130.81, "6": 123.47, "7": 110.00,
+  "8": 98.00, "9": 87.31, "10": 82.41
+};
+
+const NOTE_TYPES = [
+  "quarter", "half", "dotted-quarter", "dotted-half",
+  "eighth", "beamed-pair", "beamed-triple", "whole",
+  "rest-quarter", "rest-eighth"
+];
+
+const DYNAMICS = ["pp", "p", "mp", "mf", "f", "ff", "rit.", "dolce", "sfz", "dim."];
+
+const state = {
+  staves: [],
+  sketches: [], // { id, points: [{x, y}], width, opacity }
+  nextStaffId: 1,
+  nextItemId: 1,
+  mode: "notes", // "notes" | "pencil" | "eraser"
+  penColor: "default", // "default" | "#EF0808" | "#0000FF" | "#FECF00"
+  themeId: "cream",
+  sketchiness: 25, // 0..100
+  defaultClef: "treble",
+  soundEnabled: true,
+  isPlaying: false,
+  playTimers: [],
+  activeDrag: null,
+  activeSlur: null,
+  activeStroke: null,
+  isErasing: false,
+  toastTimer: null
+};
+const ERASER_RADIUS = 18; // in SVG viewBox units
+
+function getTheme() {
+  return THEMES[state.themeId] || THEMES.cream;
+}
+
+function getChaos() {
+  return state.sketchiness / 100;
+}
+
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.innerHTML = `<span class="dotMark"></span><span>${msg}</span>`;
+  el.hidden = false;
+  clearTimeout(state.toastTimer);
+  state.toastTimer = setTimeout(() => { el.hidden = true; }, 1800);
+}
+
+// Web Audio soft felt-piano / music-box tone
+let audioCtx = null;
+function getAudioCtx() {
+  if (!audioCtx) {
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (Ctx) audioCtx = new Ctx();
+  }
+  if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
+  return audioCtx;
+}
+
+function playTone(step, accidental = "", duration = 0.55, delay = 0, clef = "treble") {
+  if (!state.soundEnabled) return;
+  const ctx = getAudioCtx();
+  if (!ctx) return;
+
+  const map = clef === "bass" ? BASS_STEP_TO_FREQ : TREBLE_STEP_TO_FREQ;
+  let freq = map[String(step)] || (clef === "bass" ? 146.83 : 440);
+  if (accidental === "sharp") freq *= Math.pow(2, 1 / 12);
+  if (accidental === "flat") freq /= Math.pow(2, 1 / 12);
+
+  const now = ctx.currentTime + delay;
+  const osc = ctx.createOscillator();
+  const overtone = ctx.createOscillator();
+  const gain = ctx.createGain();
+  const overtoneGain = ctx.createGain();
+
+  osc.type = "triangle";
+  osc.frequency.setValueAtTime(freq, now);
+
+  overtone.type = "sine";
+  overtone.frequency.setValueAtTime(freq * 2, now);
+
+  overtoneGain.gain.setValueAtTime(0.14, now);
+  overtoneGain.gain.exponentialRampToValueAtTime(0.001, now + duration * 0.6);
+
+  gain.gain.setValueAtTime(0.0001, now);
+  gain.gain.linearRampToValueAtTime(0.15, now + 0.014);
+  gain.gain.exponentialRampToValueAtTime(0.0008, now + duration);
+
+  osc.connect(gain);
+  overtone.connect(overtoneGain);
+  overtoneGain.connect(gain);
+  gain.connect(ctx.destination);
+
+  osc.start(now);
+  overtone.start(now);
+  osc.stop(now + duration + 0.04);
+  overtone.stop(now + duration + 0.04);
+}
+
+function playChord(steps, accidental = "", duration = 0.55, clef = "treble") {
+  // Strum from lowest pitch (highest step number) upward
+  const sorted = [...steps].sort((a, b) => b - a);
+  sorted.forEach((s, idx) => {
+    playTone(s, idx === 0 ? accidental : "", duration, idx * 0.04, clef);
+  });
+}
+
+function seededNoise(seed, index = 1) {
+  const x = Math.sin(seed * 9301 + index * 49297) * 233280;
+  return (x - Math.floor(x)) * 2 - 1;
+}
+
+function clamp(val, min, max) {
+  return Math.max(min, Math.min(max, val));
+}
+
+function stepToY(step) {
+  return TOP_LINE_Y + step * HALF_STEP;
+}
+
+function yToStep(y) {
+  return clamp(Math.round((y - TOP_LINE_Y) / HALF_STEP), -2, 10);
+}
+
+function svgEl(tag, attrs = {}) {
+  const el = document.createElementNS(SVG_NS, tag);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  return el;
+}
+
+function getNoteSteps(note) {
+  if (Array.isArray(note.steps) && note.steps.length > 0) return note.steps;
+  return [typeof note.step === "number" ? note.step : 4];
+}
+
+function pickRandomNoteSpec(excludeType = null, allowBeamedAndRest = true) {
+  let pool = allowBeamedAndRest
+    ? NOTE_TYPES
+    : ["quarter", "half", "dotted-quarter", "dotted-half", "eighth", "whole"];
+  if (excludeType) pool = pool.filter((t) => t !== excludeType);
+  const type = pool[Math.floor(Math.random() * pool.length)];
+
+  let accidental = "";
+  if (!type.startsWith("rest") && Math.random() < 0.2) {
+    accidental = Math.random() < 0.5 ? "sharp" : "flat";
+  }
+
+  const groupOffsets = [];
+  if (type === "beamed-pair") {
+    groupOffsets.push(0, Math.floor(Math.random() * 5) - 2);
+  } else if (type === "beamed-triple") {
+    const dir = Math.random() < 0.5 ? 1 : -1;
+    groupOffsets.push(0, dir, dir * (Math.random() < 0.6 ? 2 : 0));
+  }
+
+  return { type, accidental, groupOffsets, seed: Math.random() };
+}
+
+function pickRandomDynamic(exclude = null) {
+  const pool = exclude ? DYNAMICS.filter((d) => d !== exclude) : DYNAMICS;
+  return pool[Math.floor(Math.random() * pool.length)];
+}
+
+function makeWobblyLine(x1, y1, x2, y2, baseWobble = 0.45, seed = 0.5) {
+  const k = getChaos();
+  const wobble = baseWobble * (k * 3.4);
+  if (wobble < 0.04) {
+    return `M ${x1.toFixed(1)} ${y1.toFixed(1)} L ${x2.toFixed(1)} ${y2.toFixed(1)}`;
+  }
+  const midX = (x1 + x2) / 2 + seededNoise(seed, 4) * wobble * 0.6;
+  const midY = (y1 + y2) / 2 + seededNoise(seed, 1) * wobble;
+  const y1w = y1 + seededNoise(seed, 2) * wobble * 0.5;
+  const y2w = y2 + seededNoise(seed, 3) * wobble * 0.5;
+  return `M ${x1.toFixed(1)} ${y1w.toFixed(1)} Q ${midX.toFixed(1)} ${midY.toFixed(1)} ${x2.toFixed(1)} ${y2w.toFixed(1)}`;
+}
+
+// Persistence
+function saveState() {
+  try {
+    const payload = {
+      title: document.getElementById("sheetTitle").value,
+      defaultClef: state.defaultClef,
+      themeId: state.themeId,
+      sketchiness: state.sketchiness,
+      sketches: state.sketches,
+      staves: state.staves.map((s) => ({
+        clef: s.clef,
+        notes: s.notes,
+        slurs: s.slurs,
+        dynamics: s.dynamics
+      }))
+    };
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+  } catch {}
+}
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("nota-music-sheet-v1");
+    if (!raw) return false;
+    const data = JSON.parse(raw);
+    if (!data || !Array.isArray(data.staves) || data.staves.length === 0) return false;
+
+    if (typeof data.title === "string") document.getElementById("sheetTitle").value = data.title;
+    if (data.themeId && THEMES[data.themeId]) setTheme(data.themeId, false);
+    if (typeof data.sketchiness === "number") setSketchiness(data.sketchiness, false);
+    if (data.defaultClef === "bass" || data.defaultClef === "treble") setDefaultClef(data.defaultClef, false);
+    if (Array.isArray(data.sketches)) {
+      state.sketches = data.sketches;
+      state.sketches.forEach((sk) => { state.nextItemId = Math.max(state.nextItemId, (sk.id || 0) + 1); });
+    }
+
+    data.staves.forEach((saved) => {
+      const st = addStaff(saved.clef || "treble", false);
+      st.notes = Array.isArray(saved.notes) ? saved.notes.map((n) => ({
+        ...n,
+        steps: Array.isArray(n.steps) ? n.steps : [typeof n.step === "number" ? n.step : 4]
+      })) : [];
+      st.slurs = Array.isArray(saved.slurs) ? saved.slurs : [];
+      st.dynamics = Array.isArray(saved.dynamics) ? saved.dynamics : [];
+      st.notes.forEach((n) => { state.nextItemId = Math.max(state.nextItemId, (n.id || 0) + 1); });
+      st.slurs.forEach((s) => { state.nextItemId = Math.max(state.nextItemId, (s.id || 0) + 1); });
+      st.dynamics.forEach((d) => { state.nextItemId = Math.max(state.nextItemId, (d.id || 0) + 1); });
+      renderStaff(st);
+    });
+    renderSketches();
+    updateStatus();
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function drawClef(parent, clef, staffObj) {
+  const t = getTheme();
+  const g = svgEl("g", { class: "clef-group" });
+  g.appendChild(svgEl("rect", {
+    x: 16, y: TOP_LINE_Y - 16, width: 38, height: 76,
+    fill: "transparent", "data-ui-only": "true"
+  }));
+
+  if (clef === "bass") {
+    const inner = svgEl("g", {
+      transform: `translate(24, ${TOP_LINE_Y + 3})`,
+      fill: "none", stroke: t.clef, "stroke-width": "1.6",
+      "stroke-linecap": "round", "stroke-linejoin": "round"
+    });
+    inner.appendChild(svgEl("path", { d: "M 5 11 C 5 4, 15 0, 20 6 C 25 13, 19 26, 6 33" }));
+    inner.appendChild(svgEl("circle", { cx: 6, cy: 11, r: 2.3, fill: t.clef }));
+    inner.appendChild(svgEl("circle", { cx: 26, cy: 6, r: 1.5, fill: t.clef }));
+    inner.appendChild(svgEl("circle", { cx: 26, cy: 16, r: 1.5, fill: t.clef }));
+    g.appendChild(inner);
+  } else {
+    const inner = svgEl("g", {
+      transform: `translate(-10, ${TOP_LINE_Y - 32})`,
+      fill: "none", stroke: t.clef, "stroke-width": "1.6",
+      "stroke-linecap": "round", "stroke-linejoin": "round"
+    });
+    inner.appendChild(svgEl("path", {
+      d: "M 41 84.5 C 42 88.5, 48.5 88.5, 49.5 82.5 L 47.2 21 C 46.8 14.5, 51.2 12.5, 53.2 17.5 C 55.2 22.8, 51.5 31.5, 46.2 38.5 C 39.2 47.5, 33.5 54.5, 34 62.5 C 34.5 70.5, 41 74.8, 48 74.2 C 55 73.6, 58.8 67.5, 57.6 60.8 C 56.4 54.2, 50.5 51.2, 45.2 53.2 C 40.5 55, 39.2 60.5, 41.8 64.8 C 43.4 67.3, 46.2 68.2, 48.2 67.2"
+    }));
+    inner.appendChild(svgEl("circle", { cx: 41.2, cy: 83.6, r: 2.2, fill: t.clef, stroke: "none" }));
+    g.appendChild(inner);
+  }
+
+  g.addEventListener("click", (e) => {
+    e.stopPropagation();
+    staffObj.clef = staffObj.clef === "treble" ? "bass" : "treble";
+    renderStaff(staffObj);
+    playTone(4, "", 0.35, 0, staffObj.clef);
+    saveState();
+  });
+
+  parent.appendChild(g);
+}
+
+function drawLedgerLines(parent, x, step, seed) {
+  const t = getTheme();
+  if (step <= -2) {
+    for (let s = -2; s >= step; s -= 2) {
+      const ly = stepToY(s);
+      parent.appendChild(svgEl("path", {
+        d: makeWobblyLine(x - 9, ly, x + 9, ly, 0.28, seed + s),
+        stroke: t.ledger, "stroke-width": "0.95", fill: "none"
+      }));
+    }
+  } else if (step >= 10) {
+    for (let s = 10; s <= step; s += 2) {
+      const ly = stepToY(s);
+      parent.appendChild(svgEl("path", {
+        d: makeWobblyLine(x - 9, ly, x + 9, ly, 0.28, seed + s),
+        stroke: t.ledger, "stroke-width": "0.95", fill: "none"
+      }));
+    }
+  }
+}
+
+function drawAccidental(parent, x, y, type) {
+  if (!type) return;
+  const t = getTheme();
+  const g = svgEl("g", {
+    stroke: t.ink, "stroke-width": "1.1", "stroke-linecap": "round",
+    fill: "none", class: "note-ink"
+  });
+  if (type === "sharp") {
+    g.appendChild(svgEl("path", { d: `M ${x - 14} ${y - 6} L ${x - 15} ${y + 7}` }));
+    g.appendChild(svgEl("path", { d: `M ${x - 10} ${y - 7} L ${x - 11} ${y + 6}` }));
+    g.appendChild(svgEl("path", { d: `M ${x - 17} ${y - 2} L ${x - 8} ${y - 4}` }));
+    g.appendChild(svgEl("path", { d: `M ${x - 17} ${y + 3} L ${x - 8} ${y + 1}` }));
+  } else if (type === "flat") {
+    g.appendChild(svgEl("path", {
+      d: `M ${x - 14} ${y - 10} L ${x - 14} ${y + 4} C ${x - 9} ${y + 2}, ${x - 8} ${y - 3}, ${x - 14} ${y - 1}`
+    }));
+  }
+  parent.appendChild(g);
+}
+
+function drawNotehead(parent, x, y, filled = true, wide = false, seed = 0.5) {
+  const t = getTheme();
+  const k = getChaos();
+  const rx = wide ? 6.2 : 5.2;
+  const ry = wide ? 3.8 : 3.6;
+  const angle = wide ? -10 : -19 + seededNoise(seed, 5) * (14 * k);
+  parent.appendChild(svgEl("ellipse", {
+    cx: x, cy: y, rx, ry,
+    transform: `rotate(${angle.toFixed(1)} ${x} ${y})`,
+    fill: filled ? t.ink : t.paper,
+    stroke: t.ink,
+    "stroke-width": filled ? "0.9" : "1.45",
+    class: filled ? "note-fill note-ink" : "note-ink"
+  }));
+}
+
+// Expressive vertical/diagonal graphite hairlines when Sketchiness is cranked up
+function drawChaosFlourish(parent, x, y, seed) {
+  const k = getChaos();
+  if (k < 0.45) return;
+  const t = getTheme();
+  const intensity = (k - 0.45) / 0.55;
+  const count = Math.floor(1 + intensity * 3);
+  for (let i = 0; i < count; i++) {
+    const ox = x + seededNoise(seed, 20 + i) * (10 + intensity * 14);
+    const len = 18 + intensity * 44 * (0.5 + Math.abs(seededNoise(seed, 30 + i)));
+    const slant = seededNoise(seed, 40 + i) * (6 + intensity * 10);
+    const y1 = y - len * 0.45 + seededNoise(seed, 50 + i) * 10;
+    const y2 = y1 + len;
+    parent.appendChild(svgEl("path", {
+      d: makeWobblyLine(ox, y1, ox + slant, y2, 0.5, seed + i * 7),
+      stroke: t.ink,
+      "stroke-width": (0.45 + intensity * 0.45).toFixed(2),
+      opacity: (0.22 + intensity * 0.35).toFixed(2),
+      "stroke-linecap": "round",
+      fill: "none",
+      class: "note-ink"
+    }));
+  }
+}
+
+function drawNoteGroup(note) {
+  const t = getTheme();
+  const k = getChaos();
+  const g = svgEl("g", { class: "note-group", "data-note-id": note.id });
+  const x = note.x;
+  const steps = getNoteSteps(note);
+  const primaryStep = steps[0];
+  const minStep = Math.min(...steps);
+  const maxStep = Math.max(...steps);
+  const avgStep = steps.reduce((a, b) => a + b, 0) / steps.length;
+  const stemUp = avgStep > 4;
+  const seed = note.seed || 0.5;
+  const stemLen = 30 + k * 30 * (0.45 + Math.abs(seededNoise(seed, 9)));
+  const stemTilt = seededNoise(seed, 10) * (k * 7.5);
+
+  const hitTop = stepToY(minStep) - 24;
+  const hitBottom = stepToY(maxStep) + 24;
+  const hitWidth = note.type === "beamed-triple" ? 48 : note.type === "beamed-pair" ? 34 : 24;
+  g.appendChild(svgEl("rect", {
+    x: x - 12, y: hitTop, width: hitWidth, height: Math.max(48, hitBottom - hitTop),
+    fill: "transparent", "data-ui-only": "true"
+  }));
+
+  if (note.type === "rest-quarter") {
+    const ry = TOP_LINE_Y + LINE_GAP * 2;
+    g.appendChild(svgEl("path", {
+      d: `M ${x - 2} ${ry - 11} L ${x + 3} ${ry - 4} L ${x - 3} ${ry + 2} L ${x + 3} ${ry + 9} C ${x - 2} ${ry + 11}, ${x - 3} ${ry + 15}, ${x + 1} ${ry + 17}`,
+      fill: "none", stroke: t.ink, "stroke-width": "1.55",
+      "stroke-linecap": "round", "stroke-linejoin": "round", class: "note-ink"
+    }));
+  } else if (note.type === "rest-eighth") {
+    const ry = TOP_LINE_Y + LINE_GAP * 2;
+    g.appendChild(svgEl("circle", { cx: x - 2, cy: ry - 4, r: 2.1, fill: t.ink, class: "note-fill" }));
+    g.appendChild(svgEl("path", {
+      d: `M ${x - 1} ${ry - 3} C ${x + 2} ${ry - 2}, ${x + 5} ${ry - 5}, ${x + 5} ${ry - 7} L ${x - 1} ${ry + 11}`,
+      fill: "none", stroke: t.ink, "stroke-width": "1.4",
+      "stroke-linecap": "round", class: "note-ink"
+    }));
+  } else if ((note.type === "beamed-pair" || note.type === "beamed-triple") && steps.length === 1) {
+    const spacing = 15;
+    const points = note.groupOffsets.map((off, idx) => {
+      const s = clamp(primaryStep + off, -2, 10);
+      return { x: x + idx * spacing, y: stepToY(s), step: s };
+    });
+
+    drawAccidental(g, points[0].x, points[0].y, note.accidental);
+    const gAvg = points.reduce((sum, p) => sum + p.step, 0) / points.length;
+    const groupStemUp = gAvg > 4;
+    const gStemLen = 27 + k * 24 * (0.4 + Math.abs(seededNoise(seed, 12)));
+    const beamY = groupStemUp
+      ? Math.min(...points.map((p) => p.y)) - gStemLen
+      : Math.max(...points.map((p) => p.y)) + gStemLen;
+
+    const firstStemX = points[0].x + (groupStemUp ? 4.6 : -4.6) + stemTilt * 0.5;
+    const lastStemX = points[points.length - 1].x + (groupStemUp ? 4.6 : -4.6) + stemTilt * 0.5;
+    const tilt = clamp((points[points.length - 1].y - points[0].y) * 0.25, -5, 5) + seededNoise(seed, 13) * (k * 6);
+
+    points.forEach((p, idx) => {
+      drawLedgerLines(g, p.x, p.step, seed + idx);
+      drawNotehead(g, p.x, p.y, true, false, seed + idx);
+      const sx = p.x + (groupStemUp ? 4.6 : -4.6);
+      const ratio = points.length > 1 ? idx / (points.length - 1) : 0;
+      const syEnd = beamY + tilt * ratio;
+      g.appendChild(svgEl("path", {
+        d: makeWobblyLine(sx, p.y, sx + stemTilt * 0.5, syEnd, 0.38, seed + idx),
+        stroke: t.ink, "stroke-width": "1.25", "stroke-linecap": "round",
+        fill: "none", class: "note-ink"
+      }));
+    });
+
+    g.appendChild(svgEl("path", {
+      d: `M ${firstStemX} ${beamY} L ${lastStemX} ${beamY + tilt}`,
+      stroke: t.ink, "stroke-width": "3.1", "stroke-linecap": "round",
+      fill: "none", class: "note-ink"
+    }));
+    drawChaosFlourish(g, points[0].x + 12, points[0].y, seed);
+  } else {
+    // Single note OR stacked chord sharing one stem!
+    const sorted = [...steps].sort((a, b) => a - b); // top to bottom
+    const isHollow = note.type === "half" || note.type === "dotted-half" || note.type === "whole";
+    const isWide = note.type === "whole";
+
+    drawAccidental(g, x, stepToY(sorted[0]), note.accidental);
+
+    // Draw each notehead (offset adjacent seconds slightly like real music engraving)
+    let prevStep = null;
+    let prevShifted = false;
+    sorted.forEach((s, idx) => {
+      const y = stepToY(s);
+      let nx = x;
+      if (prevStep !== null && Math.abs(s - prevStep) === 1 && !prevShifted) {
+        nx = x + (stemUp ? 9.2 : -9.2);
+        prevShifted = true;
+      } else {
+        prevShifted = false;
+      }
+      prevStep = s;
+
+      drawLedgerLines(g, nx, s, seed + idx);
+      drawNotehead(g, nx, y, !isHollow, isWide, seed + idx);
+
+      if (note.type === "dotted-quarter" || note.type === "dotted-half") {
+        const dotY = s % 2 === 0 ? y - 3.5 : y;
+        g.appendChild(svgEl("circle", { cx: nx + 9.5, cy: dotY, r: 1.65, fill: t.ink, class: "note-fill" }));
+      }
+    });
+
+    if (note.type !== "whole") {
+      const sx = x + (stemUp ? 4.7 : -4.7);
+      const yStart = stemUp ? stepToY(maxStep) : stepToY(minStep);
+      const yEnd = stemUp ? stepToY(minStep) - stemLen : stepToY(maxStep) + stemLen;
+      const sxEnd = sx + stemTilt;
+
+      g.appendChild(svgEl("path", {
+        d: makeWobblyLine(sx, yStart, sxEnd, yEnd, 0.42, seed),
+        stroke: t.ink, "stroke-width": "1.25", "stroke-linecap": "round",
+        fill: "none", class: "note-ink"
+      }));
+
+      if (note.type === "eighth") {
+        const flagPath = stemUp
+          ? `M ${sxEnd} ${yEnd} C ${sxEnd + 9} ${yEnd + 4}, ${sxEnd + 10} ${yEnd + 13}, ${sxEnd + 3} ${yEnd + 19}`
+          : `M ${sxEnd} ${yEnd} C ${sxEnd + 9} ${yEnd - 4}, ${sxEnd + 10} ${yEnd - 13}, ${sxEnd + 3} ${yEnd - 19}`;
+        g.appendChild(svgEl("path", {
+          d: flagPath,
+          stroke: t.ink, "stroke-width": "1.45", "stroke-linecap": "round",
+          fill: "none", class: "note-ink"
+        }));
+      }
+    }
+
+    drawChaosFlourish(g, x, stepToY(sorted[0]), seed);
+  }
+
+  return g;
+}
+
+function makeSlurPath(slur) {
+  const mx = (slur.x1 + slur.x2) / 2;
+  const my = (slur.y1 + slur.y2) / 2;
+  const dist = Math.hypot(slur.x2 - slur.x1, slur.y2 - slur.y1);
+  const lift = clamp(dist * 0.24, 12, 34) * slur.curveDir;
+  return `M ${slur.x1.toFixed(1)} ${slur.y1.toFixed(1)} Q ${mx.toFixed(1)} ${(my + lift).toFixed(1)} ${slur.x2.toFixed(1)} ${slur.y2.toFixed(1)}`;
+}
+
+// Smooth pencil path builder for freehand strokes
+function makeSketchPath(points) {
+  if (!points || points.length === 0) return "";
+  if (points.length === 1) {
+    const p = points[0];
+    return `M ${p.x.toFixed(1)} ${p.y.toFixed(1)} L ${(p.x + 0.5).toFixed(1)} ${(p.y + 0.5).toFixed(1)}`;
+  }
+  let d = `M ${points[0].x.toFixed(1)} ${points[0].y.toFixed(1)}`;
+  for (let i = 1; i < points.length - 1; i++) {
+    const midX = (points[i].x + points[i + 1].x) / 2;
+    const midY = (points[i].y + points[i + 1].y) / 2;
+    d += ` Q ${points[i].x.toFixed(1)} ${points[i].y.toFixed(1)} ${midX.toFixed(1)} ${midY.toFixed(1)}`;
+  }
+  const last = points[points.length - 1];
+  d += ` L ${last.x.toFixed(1)} ${last.y.toFixed(1)}`;
+  return d;
+}
+
+function syncSketchViewBox() {
+  const sketchSvg = document.getElementById("sketchSvg");
+  const totalH = Math.max(1, state.staves.length) * VIEW_H;
+  sketchSvg.setAttribute("viewBox", `0 0 ${VIEW_W} ${totalH}`);
+}
+
+function renderSketches() {
+  syncSketchViewBox();
+  const sketchSvg = document.getElementById("sketchSvg");
+  const t = getTheme();
+  sketchSvg.innerHTML = "";
+
+  state.sketches.forEach((stroke) => {
+    const strokeColor = stroke.color && stroke.color !== "default" ? stroke.color : t.ink;
+    const path = svgEl("path", {
+      d: makeSketchPath(stroke.points),
+      fill: "none",
+      stroke: strokeColor,
+      "stroke-width": (stroke.width || 1.4).toFixed(2),
+      "stroke-linecap": "round",
+      "stroke-linejoin": "round",
+      opacity: (stroke.opacity || 0.78).toFixed(2),
+      class: "sketch-stroke"
+    });
+
+    path.addEventListener("contextmenu", (e) => {
+      if (state.mode !== "pencil") return;
+      e.preventDefault();
+      e.stopPropagation();
+      state.sketches = state.sketches.filter((s) => s.id !== stroke.id);
+      renderSketches();
+      updateStatus();
+      saveState();
+    });
+
+    sketchSvg.appendChild(path);
+  });
+}
+
+function updateStatus() {
+  const notes = state.staves.reduce((sum, st) => sum + st.notes.length, 0);
+  const chords = state.staves.reduce((sum, st) => sum + st.notes.filter((n) => getNoteSteps(n).length > 1).length, 0);
+  const parts = [
+    `${notes} ${notes === 1 ? "note" : "notes"}`,
+    `${state.staves.length} ${state.staves.length === 1 ? "staff" : "staves"}`
+  ];
+  if (chords > 0) parts.push(`${chords} ${chords === 1 ? "chord" : "chords"}`);
+  if (state.sketches.length > 0) parts.push(`${state.sketches.length} ${state.sketches.length === 1 ? "stroke" : "strokes"}`);
+  if (state.mode === "pencil") parts.push("Pencil mode");
+  if (state.mode === "eraser") parts.push("Eraser mode");
+  document.getElementById("stat").textContent = parts.join(" · ");
+}
+
+function renderStaff(staffObj) {
+  const svg = staffObj.svg;
+  const t = getTheme();
+  svg.innerHTML = "";
+
+  const bgLayer = svgEl("g");
+  for (let i = 0; i < 5; i++) {
+    const y = TOP_LINE_Y + i * LINE_GAP;
+    bgLayer.appendChild(svgEl("path", {
+      d: makeWobblyLine(STAFF_LEFT, y, STAFF_RIGHT, y, 0.42, staffObj.id * 11 + i),
+      stroke: t.staffLine, "stroke-width": "0.95", fill: "none"
+    }));
+  }
+
+  const barXs = [STAFF_LEFT, 260, 455, 645, STAFF_RIGHT];
+  barXs.forEach((bx, idx) => {
+    const isEdge = idx === 0 || idx === barXs.length - 1;
+    bgLayer.appendChild(svgEl("line", {
+      x1: bx, y1: TOP_LINE_Y, x2: bx, y2: BOTTOM_LINE_Y,
+      stroke: isEdge ? t.barEdge : t.barMid,
+      "stroke-width": isEdge ? "1.1" : "0.8"
+    }));
+  });
+
+  drawClef(bgLayer, staffObj.clef, staffObj);
+  svg.appendChild(bgLayer);
+
+  // Slurs
+  const slursLayer = svgEl("g");
+  staffObj.slurs.forEach((slur) => {
+    const sg = svgEl("g", { class: "slur-group" });
+    const d = makeSlurPath(slur);
+    sg.appendChild(svgEl("path", { d, fill: "none", stroke: "transparent", "stroke-width": "12", "data-ui-only": "true" }));
+    sg.appendChild(svgEl("path", {
+      d, fill: "none", stroke: t.slur, "stroke-width": "1.25",
+      "stroke-linecap": "round", class: "slur-path"
+    }));
+    sg.addEventListener("click", (e) => {
+      e.stopPropagation();
+      slur.curveDir *= -1;
+      renderStaff(staffObj);
+      saveState();
+    });
+    sg.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      staffObj.slurs = staffObj.slurs.filter((s) => s.id !== slur.id);
+      renderStaff(staffObj);
+      updateStatus();
+      saveState();
+    });
+    slursLayer.appendChild(sg);
+  });
+  svg.appendChild(slursLayer);
+
+  // Dynamics
+  const dynLayer = svgEl("g");
+  staffObj.dynamics.forEach((dyn) => {
+    const dg = svgEl("g", { class: "dynamic-group" });
+    const text = svgEl("text", {
+      x: dyn.x.toFixed(1), y: dyn.y.toFixed(1),
+      "font-family": "Georgia, 'Times New Roman', serif",
+      "font-style": "italic", "font-size": "13.5",
+      fill: t.dynamic, "text-anchor": "middle"
+    });
+    text.textContent = dyn.label;
+    dg.appendChild(text);
+    dg.addEventListener("click", (e) => {
+      e.stopPropagation();
+      dyn.label = pickRandomDynamic(dyn.label);
+      renderStaff(staffObj);
+      saveState();
+    });
+    dg.addEventListener("contextmenu", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      staffObj.dynamics = staffObj.dynamics.filter((d) => d.id !== dyn.id);
+      renderStaff(staffObj);
+      saveState();
+    });
+    dynLayer.appendChild(dg);
+  });
+  svg.appendChild(dynLayer);
+
+  // Hover ghost & slur preview
+  const ghost = svgEl("g", { opacity: "0", "pointer-events": "none", "data-ui-only": "true" });
+  const ghostLedger = svgEl("line", {
+    stroke: t.ledger, "stroke-width": "0.9", "stroke-dasharray": "2 2", opacity: "0"
+  });
+  const ghostHead = svgEl("ellipse", {
+    rx: "5", ry: "3.4",
+    fill: t.ghostFill,
+    stroke: t.ghostStroke,
+    "stroke-width": "1"
+  });
+  const ghostDyn = svgEl("text", {
+    "font-family": "Georgia, 'Times New Roman', serif",
+    "font-style": "italic", "font-size": "13",
+    fill: t.ghostStroke, "text-anchor": "middle", opacity: "0"
+  });
+  ghostDyn.textContent = "pp";
+
+  const slurPreview = svgEl("path", {
+    fill: "none", stroke: t.ghostStroke,
+    "stroke-width": "1.3", "stroke-dasharray": "3 3",
+    opacity: "0", "pointer-events": "none", "data-ui-only": "true"
+  });
+
+  ghost.appendChild(ghostLedger);
+  ghost.appendChild(ghostHead);
+  ghost.appendChild(ghostDyn);
+  svg.appendChild(ghost);
+  svg.appendChild(slurPreview);
+  staffObj.ghost = { group: ghost, head: ghostHead, ledger: ghostLedger, dyn: ghostDyn, slurPreview };
+
+  // Notes
+  const notesLayer = svgEl("g");
+  staffObj.notes.forEach((note) => {
+    const noteEl = drawNoteGroup(note);
+
+    noteEl.addEventListener("mousedown", (e) => {
+      if (e.button !== 0 || e.shiftKey || state.mode !== "notes") return;
+      e.stopPropagation();
+      const pt = getSvgPoint(svg, e.clientX, e.clientY);
+      const steps = getNoteSteps(note);
+      state.activeDrag = {
+        staffObj, note,
+        startClientX: e.clientX, startClientY: e.clientY,
+        offsetX: note.x - pt.x,
+        anchorStep: yToStep(pt.y),
+        origSteps: [...steps],
+        moved: false
+      };
+      noteEl.classList.add("dragging");
+    });
+
+    noteEl.addEventListener("click", (e) => { e.stopPropagation(); });
+
+    noteEl.addEventListener("wheel", (e) => {
+      if (state.mode !== "notes") return;
+      e.preventDefault();
+      e.stopPropagation();
+      if (note.type.startsWith("rest")) {
+        const next = pickRandomNoteSpec(note.type);
+        Object.assign(note, next);
+        renderStaff(staffObj);
+        saveState();
+        return;
+      }
+      const delta = e.deltaY > 0 ? 1 : -1;
+      const steps = getNoteSteps(note);
+      const canShift = steps.every((s) => s + delta >= -2 && s + delta <= 10);
+      if (canShift) {
+        note.steps = steps.map((s) => s + delta);
+        renderStaff(staffObj);
+        playChord(note.steps, note.accidental, 0.35, staffObj.clef);
+        saveState();
+      }
+    }, { passive: false });
+
+    noteEl.addEventListener("contextmenu", (e) => {
+      if (state.mode !== "notes") return;
+      e.preventDefault();
+      e.stopPropagation();
+      staffObj.notes = staffObj.notes.filter((n) => n.id !== note.id);
+      renderStaff(staffObj);
+      updateStatus();
+      saveState();
+    });
+
+    notesLayer.appendChild(noteEl);
+  });
+  svg.appendChild(notesLayer);
+}
+
+function renderAllStaves() {
+  state.staves.forEach(renderStaff);
+  renderSketches();
+}
+
+function getSvgPoint(svg, clientX, clientY) {
+  const rect = svg.getBoundingClientRect();
+  return {
+    x: ((clientX - rect.left) / rect.width) * VIEW_W,
+    y: ((clientY - rect.top) / rect.height) * VIEW_H
+  };
+}
+
+function getSketchPoint(clientX, clientY) {
+  const sketchSvg = document.getElementById("sketchSvg");
+  const rect = sketchSvg.getBoundingClientRect();
+  const totalH = Math.max(1, state.staves.length) * VIEW_H;
+  return {
+    x: ((clientX - rect.left) / rect.width) * VIEW_W,
+    y: ((clientY - rect.top) / rect.height) * totalH
+  };
+}
+
+function addStaff(clef = state.defaultClef, shouldSave = true) {
+  const id = state.nextStaffId++;
+  const row = document.createElement("div");
+  row.className = "staff-row";
+
+  const svg = svgEl("svg", {
+    class: "staff-svg",
+    viewBox: `0 0 ${VIEW_W} ${VIEW_H}`,
+    preserveAspectRatio: "xMidYMid meet"
+  });
+
+  const removeBtn = document.createElement("button");
+  removeBtn.className = "staff-remove";
+  removeBtn.title = "Remove staff";
+  removeBtn.setAttribute("aria-label", "Remove staff");
+  removeBtn.textContent = "×";
+
+  const staffObj = {
+    id, row, svg, clef,
+    notes: [], slurs: [], dynamics: [], ghost: null
+  };
+  state.staves.push(staffObj);
+
+  removeBtn.addEventListener("click", () => {
+    if (state.staves.length <= 1) {
+      staffObj.notes = [];
+      staffObj.slurs = [];
+      staffObj.dynamics = [];
+      renderStaff(staffObj);
+      updateStatus();
+      saveState();
+      return;
+    }
+    state.staves = state.staves.filter((s) => s.id !== id);
+    row.remove();
+    syncSketchViewBox();
+    updateStatus();
+    saveState();
+  });
+
+  svg.addEventListener("mousedown", (e) => {
+    if (e.button !== 0 || !e.shiftKey || state.mode !== "notes") return;
+    e.preventDefault();
+    const pt = getSvgPoint(svg, e.clientX, e.clientY);
+    if (pt.x < NOTE_MIN_X || pt.x > NOTE_MAX_X) return;
+    const curveDir = pt.y < (TOP_LINE_Y + BOTTOM_LINE_Y) / 2 ? -1 : 1;
+    state.activeSlur = {
+      staffObj, x1: pt.x, y1: pt.y, x2: pt.x, y2: pt.y, curveDir
+    };
+  });
+
+  svg.addEventListener("mousemove", (e) => {
+    if (!staffObj.ghost || state.activeDrag || state.activeSlur || state.mode !== "notes") return;
+    const { x, y } = getSvgPoint(svg, e.clientX, e.clientY);
+    if (x < NOTE_MIN_X || x > NOTE_MAX_X || y < 10 || y > VIEW_H - 6) {
+      staffObj.ghost.group.setAttribute("opacity", "0");
+      return;
+    }
+    staffObj.ghost.group.setAttribute("opacity", "1");
+
+    if (y >= DYNAMICS_ZONE_Y) {
+      staffObj.ghost.head.setAttribute("opacity", "0");
+      staffObj.ghost.ledger.setAttribute("opacity", "0");
+      staffObj.ghost.dyn.setAttribute("x", x.toFixed(1));
+      staffObj.ghost.dyn.setAttribute("y", (DYNAMICS_ZONE_Y + 14).toFixed(1));
+      staffObj.ghost.dyn.setAttribute("opacity", "1");
+    } else {
+      staffObj.ghost.dyn.setAttribute("opacity", "0");
+      staffObj.ghost.head.setAttribute("opacity", "1");
+      const step = yToStep(y);
+      const snapY = stepToY(step);
+
+      // Snap ghost X to an existing stackable note if hovering directly above/below it
+      const nearby = staffObj.notes.find((n) =>
+        !n.type.startsWith("rest") &&
+        !n.type.startsWith("beamed") &&
+        Math.abs(n.x - x) <= 14
+      );
+      const gx = nearby ? nearby.x : x;
+
+      staffObj.ghost.head.setAttribute("cx", gx.toFixed(1));
+      staffObj.ghost.head.setAttribute("cy", snapY.toFixed(1));
+      staffObj.ghost.head.setAttribute("transform", `rotate(-20 ${gx.toFixed(1)} ${snapY.toFixed(1)})`);
+
+      if (step <= -2 || step >= 10) {
+        const ly = step <= -2 ? stepToY(-2) : stepToY(10);
+        staffObj.ghost.ledger.setAttribute("x1", (gx - 9).toFixed(1));
+        staffObj.ghost.ledger.setAttribute("x2", (gx + 9).toFixed(1));
+        staffObj.ghost.ledger.setAttribute("y1", ly.toFixed(1));
+        staffObj.ghost.ledger.setAttribute("y2", ly.toFixed(1));
+        staffObj.ghost.ledger.setAttribute("opacity", "1");
+      } else {
+        staffObj.ghost.ledger.setAttribute("opacity", "0");
+      }
+    }
+  });
+
+  svg.addEventListener("mouseleave", () => {
+    if (staffObj.ghost) staffObj.ghost.group.setAttribute("opacity", "0");
+  });
+
+  svg.addEventListener("click", (e) => {
+    if (e.shiftKey || state.mode !== "notes") return;
+    const { x, y } = getSvgPoint(svg, e.clientX, e.clientY);
+    if (x < NOTE_MIN_X || x > NOTE_MAX_X) return;
+
+    if (y >= DYNAMICS_ZONE_Y) {
+      staffObj.dynamics.push({
+        id: state.nextItemId++,
+        x: clamp(x, NOTE_MIN_X, NOTE_MAX_X),
+        y: DYNAMICS_ZONE_Y + 14,
+        label: pickRandomDynamic()
+      });
+      renderStaff(staffObj);
+      saveState();
+      return;
+    }
+
+    const step = yToStep(y);
+
+    // Chord stacking: if clicking directly above/below an existing single note, stack onto its stem!
+    const existing = staffObj.notes.find((n) =>
+      !n.type.startsWith("rest") &&
+      !n.type.startsWith("beamed") &&
+      Math.abs(n.x - x) <= 14
+    );
+
+    if (existing) {
+      const steps = getNoteSteps(existing);
+      if (!steps.includes(step) && steps.length < 4) {
+        existing.steps = [...steps, step].sort((a, b) => a - b);
+        renderStaff(staffObj);
+        updateStatus();
+        playChord(existing.steps, existing.accidental, 0.65, staffObj.clef);
+        saveState();
+        return;
+      }
+    }
+
+    const spec = pickRandomNoteSpec();
+    const note = {
+      id: state.nextItemId++,
+      x: clamp(x, NOTE_MIN_X, NOTE_MAX_X - (spec.type.startsWith("beamed") ? 28 : 0)),
+      steps: [step],
+      ...spec
+    };
+
+    staffObj.notes.push(note);
+    renderStaff(staffObj);
+    updateStatus();
+    saveState();
+
+    if (!note.type.startsWith("rest")) {
+      playTone(step, note.accidental, 0.55, 0, staffObj.clef);
+    }
+  });
+
+  row.appendChild(svg);
+  row.appendChild(removeBtn);
+  document.getElementById("staves").appendChild(row);
+
+  renderStaff(staffObj);
+  syncSketchViewBox();
+  updateStatus();
+  if (shouldSave) saveState();
+  return staffObj;
+}
+
+// Freehand graphite pencil & circle eraser on #sketchSvg
+const sketchSvgEl = document.getElementById("sketchSvg");
+const eraserRingEl = document.getElementById("eraserRing");
+
+function distToSegment(p, a, b) {
+  const dx = b.x - a.x;
+  const dy = b.y - a.y;
+  const lenSq = dx * dx + dy * dy;
+  if (lenSq === 0) return Math.hypot(p.x - a.x, p.y - a.y);
+  let t = ((p.x - a.x) * dx + (p.y - a.y) * dy) / lenSq;
+  t = clamp(t, 0, 1);
+  return Math.hypot(p.x - (a.x + t * dx), p.y - (a.y + t * dy));
+}
+
+function strokeHitsCircle(stroke, center, radius) {
+  const pts = stroke.points;
+  if (!pts || pts.length === 0) return false;
+  if (pts.length === 1) return Math.hypot(center.x - pts[0].x, center.y - pts[0].y) <= radius;
+  for (let i = 0; i < pts.length - 1; i++) {
+    if (distToSegment(center, pts[i], pts[i + 1]) <= radius) return true;
+  }
+  return false;
+}
+
+function eraseAtPoint(svgPt) {
+  const before = state.sketches.length;
+  state.sketches = state.sketches.filter((s) => !strokeHitsCircle(s, svgPt, ERASER_RADIUS));
+  if (state.sketches.length !== before) {
+    renderSketches();
+    updateStatus();
+    saveState();
+  }
+}
+
+function updateEraserRing(clientX, clientY) {
+  if (state.mode !== "eraser") {
+    eraserRingEl.style.display = "none";
+    return;
+  }
+  const rect = sketchSvgEl.getBoundingClientRect();
+  const pxRadius = (ERASER_RADIUS / VIEW_W) * rect.width;
+  const size = Math.max(18, pxRadius * 2);
+  eraserRingEl.style.width = `${size}px`;
+  eraserRingEl.style.height = `${size}px`;
+  eraserRingEl.style.left = `${clientX}px`;
+  eraserRingEl.style.top = `${clientY}px`;
+  eraserRingEl.style.display = "block";
+}
+
+sketchSvgEl.addEventListener("pointerdown", (e) => {
+  if (e.button !== 0) return;
+  if (state.mode === "eraser") {
+    e.preventDefault();
+    sketchSvgEl.setPointerCapture(e.pointerId);
+    state.isErasing = true;
+    eraserRingEl.classList.add("active");
+    updateEraserRing(e.clientX, e.clientY);
+    eraseAtPoint(getSketchPoint(e.clientX, e.clientY));
+    return;
+  }
+  if (state.mode !== "pencil") return;
+  e.preventDefault();
+  sketchSvgEl.setPointerCapture(e.pointerId);
+  const pt = getSketchPoint(e.clientX, e.clientY);
+  const stroke = {
+    id: state.nextItemId++,
+    points: [pt],
+    color: state.penColor,
+    width: 1.15 + Math.random() * 0.75,
+    opacity: state.penColor === "default" ? 0.7 + Math.random() * 0.22 : 0.88
+  };
+  state.sketches.push(stroke);
+  state.activeStroke = { stroke, lastPt: pt };
+  renderSketches();
+});
+
+sketchSvgEl.addEventListener("pointermove", (e) => {
+  if (state.mode === "eraser") {
+    updateEraserRing(e.clientX, e.clientY);
+    if (state.isErasing) {
+      eraseAtPoint(getSketchPoint(e.clientX, e.clientY));
+    }
+    return;
+  }
+  if (!state.activeStroke) return;
+  const pt = getSketchPoint(e.clientX, e.clientY);
+  const prev = state.activeStroke.lastPt;
+  const dist = Math.hypot(pt.x - prev.x, pt.y - prev.y);
+  if (dist < 2.2) return;
+  state.activeStroke.stroke.points.push(pt);
+  state.activeStroke.lastPt = pt;
+  const lastPath = sketchSvgEl.lastElementChild;
+  if (lastPath) {
+    lastPath.setAttribute("d", makeSketchPath(state.activeStroke.stroke.points));
+  }
+});
+
+sketchSvgEl.addEventListener("pointerleave", () => {
+  eraserRingEl.style.display = "none";
+});
+
+function finishStroke() {
+  if (state.isErasing) {
+    state.isErasing = false;
+    eraserRingEl.classList.remove("active");
+  }
+  if (!state.activeStroke) return;
+  state.activeStroke = null;
+  updateStatus();
+  saveState();
+}
+sketchSvgEl.addEventListener("pointerup", finishStroke);
+sketchSvgEl.addEventListener("pointercancel", finishStroke);
+
+// Global mousemove / mouseup for note dragging and slur drawing
+window.addEventListener("mousemove", (e) => {
+  if (state.activeDrag) {
+    const d = state.activeDrag;
+    if (Math.hypot(e.clientX - d.startClientX, e.clientY - d.startClientY) > 4) d.moved = true;
+    if (!d.moved) return;
+
+    const pt = getSvgPoint(d.staffObj.svg, e.clientX, e.clientY);
+    const maxX = d.note.type.startsWith("beamed") ? NOTE_MAX_X - 28 : NOTE_MAX_X;
+    d.note.x = clamp(pt.x + d.offsetX, NOTE_MIN_X, maxX);
+
+    if (!d.note.type.startsWith("rest")) {
+      const currentStep = yToStep(pt.y);
+      const delta = currentStep - d.anchorStep;
+      const minOrig = Math.min(...d.origSteps);
+      const maxOrig = Math.max(...d.origSteps);
+      const clampedDelta = clamp(delta, -2 - minOrig, 10 - maxOrig);
+      const nextSteps = d.origSteps.map((s) => s + clampedDelta);
+
+      if (nextSteps[0] !== getNoteSteps(d.note)[0]) {
+        d.note.steps = nextSteps;
+        playChord(d.note.steps, d.note.accidental, 0.28, d.staffObj.clef);
+      }
+    }
+    renderStaff(d.staffObj);
+  } else if (state.activeSlur) {
+    const s = state.activeSlur;
+    const pt = getSvgPoint(s.staffObj.svg, e.clientX, e.clientY);
+    s.x2 = clamp(pt.x, NOTE_MIN_X, NOTE_MAX_X);
+    s.y2 = clamp(pt.y, 12, VIEW_H - 12);
+    if (s.staffObj.ghost && s.staffObj.ghost.slurPreview) {
+      s.staffObj.ghost.slurPreview.setAttribute("d", makeSlurPath(s));
+      s.staffObj.ghost.slurPreview.setAttribute("opacity", "1");
+    }
+  }
+});
+
+window.addEventListener("mouseup", () => {
+  if (state.activeDrag) {
+    const d = state.activeDrag;
+    state.activeDrag = null;
+    if (!d.moved) {
+      const isChord = getNoteSteps(d.note).length > 1;
+      const next = pickRandomNoteSpec(d.note.type, !isChord);
+      Object.assign(d.note, next);
+      renderStaff(d.staffObj);
+      if (!d.note.type.startsWith("rest")) {
+        playChord(getNoteSteps(d.note), d.note.accidental, 0.5, d.staffObj.clef);
+      }
+    }
+    saveState();
+  }
+
+  if (state.activeSlur) {
+    const s = state.activeSlur;
+    state.activeSlur = null;
+    if (s.staffObj.ghost && s.staffObj.ghost.slurPreview) {
+      s.staffObj.ghost.slurPreview.setAttribute("opacity", "0");
+    }
+    if (Math.hypot(s.x2 - s.x1, s.y2 - s.y1) > 18) {
+      s.staffObj.slurs.push({
+        id: state.nextItemId++,
+        x1: s.x1, y1: s.y1, x2: s.x2, y2: s.y2, curveDir: s.curveDir
+      });
+      renderStaff(s.staffObj);
+      updateStatus();
+      saveState();
+    }
+  }
+});
+
+// Playback
+function stopPlayback() {
+  state.playTimers.forEach((t) => clearTimeout(t));
+  state.playTimers = [];
+  state.isPlaying = false;
+  document.querySelectorAll(".note-group.active-play").forEach((el) => el.classList.remove("active-play"));
+  const playBtn = document.getElementById("playBtn");
+  playBtn.textContent = "Play";
+  playBtn.setAttribute("aria-pressed", "false");
+}
+
+function playSheet() {
+  if (state.isPlaying) { stopPlayback(); return; }
+  const sequence = [];
+  state.staves.forEach((staff) => {
+    [...staff.notes].sort((a, b) => a.x - b.x).forEach((note) => sequence.push({ staff, note }));
+  });
+  if (sequence.length === 0) {
+    showToast("Click a staff to add some notes first");
+    return;
+  }
+
+  state.isPlaying = true;
+  const playBtn = document.getElementById("playBtn");
+  playBtn.textContent = "Stop";
+  playBtn.setAttribute("aria-pressed", "true");
+
+  let timeMs = 0;
+  sequence.forEach(({ staff, note }) => {
+    const stepDuration =
+      note.type === "whole" ? 760 :
+      note.type === "dotted-half" ? 640 :
+      note.type === "half" ? 520 :
+      note.type === "beamed-triple" ? 460 :
+      note.type === "beamed-pair" ? 360 :
+      note.type === "eighth" ? 230 : 340;
+
+    const tStart = setTimeout(() => {
+      const el = staff.svg.querySelector(`[data-note-id="${note.id}"]`);
+      if (el) el.classList.add("active-play");
+
+      const steps = getNoteSteps(note);
+      if ((note.type === "beamed-pair" || note.type === "beamed-triple") && steps.length === 1) {
+        note.groupOffsets.forEach((off, idx) => {
+          const s = clamp(steps[0] + off, -2, 10);
+          playTone(s, idx === 0 ? note.accidental : "", 0.35, idx * 0.14, staff.clef);
+        });
+      } else if (!note.type.startsWith("rest")) {
+        playChord(steps, note.accidental, stepDuration / 700, staff.clef);
+      }
+
+      const tEnd = setTimeout(() => { if (el) el.classList.remove("active-play"); }, stepDuration - 40);
+      state.playTimers.push(tEnd);
+    }, timeMs);
+
+    state.playTimers.push(tStart);
+    timeMs += stepDuration;
+  });
+
+  state.playTimers.push(setTimeout(stopPlayback, timeMs + 150));
+}
+
+function scatterSheet() {
+  stopPlayback();
+  state.staves.forEach((staff) => {
+    staff.notes = [];
+    staff.slurs = [];
+    staff.dynamics = [];
+    let cursorX = NOTE_MIN_X + 12 + Math.random() * 18;
+    let prevNote = null;
+
+    while (cursorX < NOTE_MAX_X - 42) {
+      const spec = pickRandomNoteSpec();
+      const baseStep = Math.floor(Math.random() * 10) - 1;
+      const steps = [baseStep];
+
+      // Occasionally generate a stacked chord!
+      if (!spec.type.startsWith("rest") && !spec.type.startsWith("beamed") && Math.random() < 0.22) {
+        const second = clamp(baseStep + (Math.random() < 0.5 ? 2 : -2), -2, 10);
+        if (second !== baseStep) steps.push(second);
+      }
+
+      const note = { id: state.nextItemId++, x: cursorX, steps: steps.sort((a, b) => a - b), ...spec };
+      staff.notes.push(note);
+
+      if (prevNote && !prevNote.type.startsWith("rest") && !note.type.startsWith("rest") && Math.random() < 0.25) {
+        staff.slurs.push({
+          id: state.nextItemId++,
+          x1: prevNote.x, y1: stepToY(getNoteSteps(prevNote)[0]) - 8,
+          x2: note.x, y2: stepToY(steps[0]) - 8, curveDir: -1
+        });
+      }
+      if (Math.random() < 0.14) {
+        staff.dynamics.push({
+          id: state.nextItemId++,
+          x: cursorX, y: DYNAMICS_ZONE_Y + 14, label: pickRandomDynamic()
+        });
+      }
+
+      prevNote = note;
+      const advance = spec.type === "beamed-triple" ? 68 : spec.type === "beamed-pair" ? 52 : 38;
+      cursorX += advance + Math.random() * 36;
+    }
+    renderStaff(staff);
+  });
+  updateStatus();
+  saveState();
+}
+
+// Standalone SVG export (includes theme paper, title, staves, and freehand pencil sketches!)
+function buildCombinedSvgString() {
+  const t = getTheme();
+  const paddingX = 56;
+  const headerH = 74;
+  const footerH = 44;
+  const totalW = VIEW_W + paddingX * 2;
+  const totalH = headerH + state.staves.length * VIEW_H + footerH;
+  const title = document.getElementById("sheetTitle").value || "Untitled Sketch";
+
+  const root = svgEl("svg", {
+    xmlns: SVG_NS,
+    viewBox: `0 0 ${totalW} ${totalH}`,
+    width: totalW,
+    height: totalH
+  });
+
+  root.appendChild(svgEl("rect", {
+    x: 0, y: 0, width: totalW, height: totalH, fill: t.paper
+  }));
+
+  const titleEl = svgEl("text", {
+    x: paddingX, y: 46, fill: t.title,
+    "font-family": "'Zen Maru Gothic', Georgia, serif",
+    "font-weight": "700", "font-size": "22"
+  });
+  titleEl.textContent = title;
+  root.appendChild(titleEl);
+
+  state.staves.forEach((staff, idx) => {
+    const g = svgEl("g", { transform: `translate(${paddingX}, ${headerH + idx * VIEW_H})` });
+    const clone = staff.svg.cloneNode(true);
+    clone.querySelectorAll('[data-ui-only="true"]').forEach((el) => el.remove());
+    while (clone.firstChild) g.appendChild(clone.firstChild);
+    root.appendChild(g);
+  });
+
+  // Include freehand graphite sketches at exact sheet coordinates
+  if (state.sketches.length > 0) {
+    const skGroup = svgEl("g", { transform: `translate(${paddingX}, ${headerH})` });
+    state.sketches.forEach((stroke) => {
+      const strokeColor = stroke.color && stroke.color !== "default" ? stroke.color : t.ink;
+      skGroup.appendChild(svgEl("path", {
+        d: makeSketchPath(stroke.points),
+        fill: "none",
+        stroke: strokeColor,
+        "stroke-width": (stroke.width || 1.4).toFixed(2),
+        "stroke-linecap": "round",
+        "stroke-linejoin": "round",
+        opacity: (stroke.opacity || 0.78).toFixed(2)
+      }));
+    });
+    root.appendChild(skGroup);
+  }
+
+  const footerEl = svgEl("text", {
+    x: paddingX, y: totalH - 18, fill: t.mute,
+    "font-family": "'Zen Kaku Gothic New', Georgia, serif",
+    "font-size": "11", "letter-spacing": "0.6"
+  });
+  footerEl.textContent = `No. 1 — Manuscript (${t.name})`;
+  root.appendChild(footerEl);
+
+  return new XMLSerializer().serializeToString(root);
+}
+
+async function copySvgToClipboard() {
+  const svgText = buildCombinedSvgString();
+  const btn = document.getElementById("copySvgBtn");
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(svgText);
+    } else {
+      throw new Error("fallback");
+    }
+  } catch {
+    const ta = document.createElement("textarea");
+    ta.value = svgText;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand("copy");
+    ta.remove();
+  }
+  btn.textContent = "Copied!";
+  btn.classList.add("ok");
+  showToast("Copied SVG to clipboard");
+  setTimeout(() => {
+    btn.textContent = "Copy SVG";
+    btn.classList.remove("ok");
+  }, 1500);
+}
+
+function downloadSvgFile() {
+  const svgText = buildCombinedSvgString();
+  const title = document.getElementById("sheetTitle").value || "music-sheet";
+  const blob = new Blob([svgText], { type: "image/svg+xml;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.download = `${title.toLowerCase().replace(/[^a-z0-9]+/g, "-") || "music-sheet"}.svg`;
+  link.href = url;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function exportSheetPng() {
+  const svgText = buildCombinedSvgString();
+  const title = document.getElementById("sheetTitle").value || "music-sheet";
+  const blob = new Blob([svgText], { type: "image/svg+xml;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const img = new Image();
+  img.onload = () => {
+    const scale = 2;
+    const outCanvas = document.createElement("canvas");
+    outCanvas.width = img.width * scale;
+    outCanvas.height = img.height * scale;
+    const ctx = outCanvas.getContext("2d");
+    ctx.scale(scale, scale);
+    ctx.drawImage(img, 0, 0);
+    URL.revokeObjectURL(url);
+
+    const link = document.createElement("a");
+    link.download = `${title.toLowerCase().replace(/[^a-z0-9]+/g, "-") || "music-sheet"}.png`;
+    link.href = outCanvas.toDataURL("image/png");
+    link.click();
+  };
+  img.src = url;
+}
+
+// Mode, Theme, Sketchiness, Clef setters
+function setMode(mode) {
+  state.mode = mode;
+  const stage = document.getElementById("stage");
+  stage.classList.toggle("pencil-mode", mode === "pencil");
+  stage.classList.toggle("eraser-mode", mode === "eraser");
+  if (mode !== "eraser") eraserRingEl.style.display = "none";
+  document.getElementById("penColors").hidden = mode !== "pencil";
+  document.querySelectorAll("[data-mode]").forEach((btn) => {
+    btn.setAttribute("aria-pressed", String(btn.dataset.mode === mode));
+  });
+  updateStatus();
+}
+
+function setPenColor(color) {
+  state.penColor = color;
+  document.querySelectorAll("[data-pen-color]").forEach((btn) => {
+    btn.setAttribute("aria-pressed", String(btn.dataset.penColor === color));
+  });
+}
+
+function setTheme(themeId, shouldSave = true) {
+  if (!THEMES[themeId]) return;
+  state.themeId = themeId;
+  const t = getTheme();
+  const rootStyle = document.documentElement.style;
+  rootStyle.setProperty("--stage-bg", t.paper);
+  rootStyle.setProperty("--stage-title", t.title);
+  rootStyle.setProperty("--stage-mute", t.mute);
+  rootStyle.setProperty("--stage-play", t.playHi);
+  document.querySelectorAll("[data-theme-id]").forEach((btn) => {
+    btn.setAttribute("aria-pressed", String(btn.dataset.themeId === themeId));
+  });
+  const defSwatch = document.getElementById("defaultPenSwatch");
+  if (defSwatch) defSwatch.style.background = t.ink;
+  renderAllStaves();
+  if (shouldSave) saveState();
+}
+
+function setSketchiness(val, shouldSave = true) {
+  state.sketchiness = clamp(Number(val), 0, 100);
+  document.getElementById("sketchSlider").value = state.sketchiness;
+  const label =
+    state.sketchiness < 10 ? "Crisp" :
+    state.sketchiness < 45 ? "Hand-drawn" :
+    state.sketchiness < 78 ? "Expressive" : "Wild score";
+  document.getElementById("sketchLabel").textContent = label;
+  renderAllStaves();
+  if (shouldSave) saveState();
+}
+
+function setDefaultClef(clef, shouldSave = true) {
+  state.defaultClef = clef;
+  document.querySelectorAll("[data-clef]").forEach((btn) => {
+    btn.setAttribute("aria-pressed", String(btn.dataset.clef === clef));
+  });
+  if (shouldSave) saveState();
+}
+
+function undoSketch() {
+  if (state.sketches.length === 0) return;
+  state.sketches.pop();
+  renderSketches();
+  updateStatus();
+  saveState();
+}
+
+// Menu & overlay logic
+const menuBtn = document.getElementById("menuBtn");
+const menuList = document.getElementById("menuList");
+const ov = document.getElementById("ov");
+
+function closeMenu() {
+  menuList.hidden = true;
+  menuBtn.setAttribute("aria-expanded", "false");
+}
+
+function closeOverlay() {
+  ov.hidden = true;
+  ov.querySelectorAll(".panel").forEach((p) => { p.hidden = true; });
+}
+
+menuBtn.addEventListener("click", (e) => {
+  e.stopPropagation();
+  if (!ov.hidden) { closeOverlay(); return; }
+  const open = menuList.hidden;
+  menuList.hidden = !open;
+  menuBtn.setAttribute("aria-expanded", String(open));
+});
+
+menuList.querySelectorAll("[data-panel]").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    closeMenu();
+    ov.hidden = false;
+    ov.querySelectorAll(".panel").forEach((p) => {
+      p.hidden = p.id !== `p-${btn.dataset.panel}`;
+    });
+  });
+});
+
+ov.querySelectorAll(".back").forEach((btn) => btn.addEventListener("click", closeOverlay));
+
+document.addEventListener("click", (e) => {
+  if (!menuList.hidden && !menuList.contains(e.target) && e.target !== menuBtn) closeMenu();
+});
+
+// Wire controls
+document.querySelectorAll("[data-mode]").forEach((btn) => {
+  btn.addEventListener("click", () => setMode(btn.dataset.mode));
+});
+document.querySelectorAll("[data-pen-color]").forEach((btn) => {
+  btn.addEventListener("click", () => setPenColor(btn.dataset.penColor));
+});
+
+document.getElementById("sketchSlider").addEventListener("input", (e) => {
+  setSketchiness(e.target.value);
+});
+
+document.querySelectorAll("[data-theme-id]").forEach((btn) => {
+  btn.addEventListener("click", () => setTheme(btn.dataset.themeId));
+});
+
+document.getElementById("addStaffBtn").addEventListener("click", () => {
+  addStaff();
+  const sc = document.getElementById("sheetScroll");
+  sc.scrollTop = sc.scrollHeight;
+});
+document.getElementById("addStaffInline").addEventListener("click", () => {
+  addStaff();
+  const sc = document.getElementById("sheetScroll");
+  sc.scrollTop = sc.scrollHeight;
+});
+document.getElementById("playBtn").addEventListener("click", playSheet);
+document.getElementById("scatterBtn").addEventListener("click", scatterSheet);
+document.getElementById("soundToggle").addEventListener("click", (e) => {
+  state.soundEnabled = !state.soundEnabled;
+  e.target.setAttribute("aria-pressed", String(state.soundEnabled));
+});
+document.getElementById("clearBtn").addEventListener("click", () => {
+  stopPlayback();
+  state.staves.forEach((st) => {
+    st.notes = [];
+    st.slurs = [];
+    st.dynamics = [];
+    renderStaff(st);
+  });
+  state.sketches = [];
+  renderSketches();
+  updateStatus();
+  saveState();
+});
+document.querySelectorAll("[data-clef]").forEach((btn) => {
+  btn.addEventListener("click", () => setDefaultClef(btn.dataset.clef));
+});
+document.getElementById("copySvgBtn").addEventListener("click", copySvgToClipboard);
+document.getElementById("downloadSvgBtn").addEventListener("click", downloadSvgFile);
+document.getElementById("exportPngBtn").addEventListener("click", exportSheetPng);
+document.getElementById("sheetTitle").addEventListener("input", saveState);
+
+// Keyboard shortcuts
+window.addEventListener("keydown", (e) => {
+  if (document.activeElement && document.activeElement.tagName === "INPUT") return;
+  const k = e.key.toLowerCase();
+  if (e.key === "Escape") {
+    closeMenu();
+    closeOverlay();
+  } else if (e.code === "Space") {
+    e.preventDefault();
+    playSheet();
+  } else if (k === "a") {
+    addStaff();
+  } else if (k === "r") {
+    scatterSheet();
+  } else if (k === "d") {
+    setMode(state.mode === "pencil" ? "notes" : "pencil");
+  } else if (k === "e") {
+    setMode(state.mode === "eraser" ? "notes" : "eraser");
+  }
+});
+
+// Boot
+setTheme("cream", false);
+setSketchiness(25, false);
+if (!loadState()) {
+  addStaff("treble", false);
+}
+</script>
+</body>
+</html>
